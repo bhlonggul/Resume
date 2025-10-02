@@ -1,0 +1,220 @@
+%-------------------------
+% Resume in Latex
+% Author : Brian Hlonggul
+% Based off of: https://github.com/sb2nov/resume
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    {\Huge \scshape Brian Hlonggul} \\ \vspace{1pt}
+    \small \raisebox{-0.1\height}\faPhone\ (626)420-4059 ~ \href{mailto:bhlonggul@gmail.com}{\raisebox{-0.2\height}\faEnvelope\  \underline{bhlonggul@gmail.com}} ~ 
+    \href{https://www.linkedin.com/in/brian-hlonggul-45222b356/}{\raisebox{-0.2\height}\faLinkedin\ \underline{Brian Hlonggul}}  ~
+    \href{https://github.com/bhlonggul}{\raisebox{-0.2\height}\faGithub\ \underline{bhlonggul}}
+    \vspace{-8pt}
+\end{center}
+
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {California State University, Fullerton}{August 2025 -- May 2027}
+      {Bachelor of Science in Computer Science}{Fullerton, California}
+  \resumeSubHeadingListEnd
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Mt. San Antonio College}{February 2021 -- May 2025}
+      {Computer Science Transfer}{Walnut, California}
+          \resumeItem{\textbf{Relevant Coursework}{: Data Structures, Object-Oriented Programming, Foundations of Software Engineering, Algorithms, Discrete Mathematics} }
+  \resumeSubHeadingListEnd
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Java, Python, C++, Assembly} \\
+     \textbf{Tools}{: VS Code, Arduino/ArduinoIDE, Git/GitHub, Jupyter Notebook, Unity} \\
+    }}
+ \end{itemize}
+ \vspace{-16pt}
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Student Data Science Researcher}{May 2025 -- June 2025}
+      {CIC|PCUBED California State University, Fullerton}{Fullerton, CA}
+      \resumeItemListStart
+        \resumeItem{Led data science research alongside a peer, focusing on the correlation between digital behavior and mental health metrics.}
+        \resumeItem{Collaborated with one peer and presented findings to a large cohort of 20+ student participants and faculty, demonstrating strong technical communication skills.}
+        \resumeItem{Developed a data analysis solution in Python using Jupyter Notebook, gaining proficiency with core libraries including Pandas, NumPy, MatPlotLib, Seaborn, and SKLearn.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {IHSS Provider}{December 2024 -- Present}
+      {In-Home Supportive Services}{Pomona, CA}
+      \resumeItemListStart
+        \resumeItem{Provided direct personal assistance and client-centered care for individuals with complex needs, meticulously ensuring critical daily activities were performed safely and effectively on a continuous basis.}
+        \resumeItem{Managed and executed an average of 15+ hours of service per week, effectively balancing the required workload with a full-time Computer Science course load.}
+        \resumeItem{Established and maintained clear, empathetic communication with the client and family to quickly adapt care plans, resulting in high client satisfaction.}
+    \resumeItemListEnd
+    
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Algorithm Visualizer} $|$ \emph{Python, Pygame, Matplotlib}}{September 2025}
+          \resumeItemListStart
+            \resumeItem{Designed and implemented a full-stack analysis tool in Python and C++ to benchmark and visualize nine classical sorting algorithms (e.g., Quick Sort, Merge Sort, Radix Sort).}
+            \resumeItem{Delivered a technical presentation on the project's methodology, performance results, and key takeaways to 30+ students, demonstrating strong technical communication skills.}
+          \resumeItemListEnd
+      
+    \resumeSubHeadingListEnd
+\vspace{-15pt}
+
+
+%
+
+%-----------INVOLVEMENT---------------
+\section{Extracurricular}
+    \resumeSubHeadingListStart
+        \resumeSubheading{Association for Computing Machinery (ACM)}{Fall 2025 -- Present}{Member}{California State University, Fullerton}
+            \resumeItemListStart
+                \resumeItem{Actively engage in weekly technical workshops focused on development tools, including Git/Github and Unity.}
+                \resumeItem{Frequently interacted with Computer Science peers in technical discussions to share knowledge on new development tools and best practices, enhancing collective understanding of the field.}
+            \resumeItemListEnd
+        
+    \resumeSubHeadingListEnd
+    \resumeSubHeadingListStart
+        \resumeSubheading{Computer Science Club}{Fall 2024 -- Spring 2025}{Member}{Mt. San Antonio College}
+            \resumeItemListStart
+                \resumeItem{Collaborated with club officers to design and construct a Bluetooth-controlled electric circuit car. This effort leveraged the Arduino platform and Arduino IDE for embedded programming, resulting in a fully functional prototype that successfully demonstrated remote control and circuit integration.}
+            \resumeItemListEnd
+        
+    \resumeSubHeadingListEnd
+
+
+\end{document}
